@@ -1,5 +1,4 @@
-Shown below is the **database schema** for the VinFlix web application.
-The schema can be found [here](https://dbdiagram.io/d/5cec23d81f6a891a6a6579da)
+Shown below is the **[database schema](https://dbdiagram.io/d/5cec23d81f6a891a6a6579da)** for the VinFlix web application.
 
 ### `users`
 | Column Name     | Data Type     | Details                   |
