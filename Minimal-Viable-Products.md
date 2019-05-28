@@ -28,6 +28,8 @@ Listed below are the **MVP's** VinFlix aims to recreate followed by the intended
 * Documentation regarding setup, functionality, and features
 
 
+***
+
 
 ## **Bonus MVPs**
 
