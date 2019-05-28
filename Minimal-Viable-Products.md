@@ -1,4 +1,4 @@
-Listed below are the primary features VinFlix aims to recreate followed by the intended date of completion. 
+Listed below are the **MVP's** VinFlix aims to recreate followed by the intended date of completion. 
 
 ## **Primary MVPs**
 
