@@ -10,19 +10,19 @@ Listed below are the **MVP's** VinFlix aims to recreate followed by the intended
 * Users can utilize a demo login to explore the site
 * Users cannot view the video index or watch a video without logging in
 
-### **3.** `Video Browse Page` _(06/03/2019 - 3 days)_
+### **3.** `Video Browse Page` _(06/03/2019 - 2 days)_
 * Logged in users may view videos
 * Display all videos along with relevant data
 
-### **4.** `Genres` (06/04/2019 - 1 day)
-* Videos are tagged, sorted, and organized via genre
-
-### **5.** `Search` _(06/05/2019 - 1 day)_
-* Videos can be searched via name, actor, director, genre, and other key words
-
-### **6.** `My List` _(06/06/2019 - 1 day)_
+### **4.** `My List` _(06/04/2019 - 1 day)_
 * Users can create, read, update, and delete (CRUD) from personalized My List
 * My List will be displayed on the video browse page for each new session
+
+### **5.** `Custom Video Player` (06/06/2019 - 1.5 day)
+* When selected on the browse page, videos can be viewed on custom player
+
+### **6.** `Search` _(06/07/2019 - 1 day)_
+* Videos can be searched via name, actor, director, genre, and other key words
 
 ### **7.** `Production README` _(06/07/2019 - 0.5 days)_
 * Documentation regarding setup, functionality, and features
@@ -50,3 +50,6 @@ Listed below are the **MVP's** VinFlix aims to recreate followed by the intended
 ### **5.** `Notifications` _(1 day)_
 * Users are provided notifications regarding new releases
 
+### **6.** `Organization` (06/04/2019 - 1 day)
+* Videos are tagged, sorted, and organized via a variety of categoriesC
+* Categories include (but are not limited to) genre, director, actor, title, etc.
