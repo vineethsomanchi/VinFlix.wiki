@@ -50,6 +50,6 @@ Listed below are the **MVP's** VinFlix aims to recreate followed by the intended
 ### **5.** `Notifications` _(1 day)_
 * Users are provided notifications regarding new releases
 
-### **6.** `Organization` (06/04/2019 - 1 day)
+### **6.** `Organization` _(1 day)_
 * Videos are tagged, sorted, and organized via a variety of categoriesC
 * Categories include (but are not limited to) genre, director, actor, title, etc.
