@@ -21,4 +21,4 @@ Shown below are the **backend routes** user in the VinFlix web application.
 #### `profiles`
 * `POST /api/users/:id/profiles/` - Specific user creates profiles
 * `DELETE /api/users/:id/profiles/:id` - User deletes profile
-* `PATCH /api/users/:id/profiles/:id` - User edits login information
+* `PATCH /api/users/:id/profiles/:id` - User edits profile information
