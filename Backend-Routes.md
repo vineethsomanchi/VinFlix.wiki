@@ -9,7 +9,6 @@ Shown below are the **backend routes** user in the VinFlix web application.
 #### `users`
 * `POST /api/users/` - User creates new account
 * `DELETE /api/users/:id` - User deletes account
-* `PATCH /api/users/:id` - User edits login information
 
 #### `session`
 * `POST /api/session` - Signing in
@@ -18,3 +17,8 @@ Shown below are the **backend routes** user in the VinFlix web application.
 #### `videos`
 * `GET /api/browse` - See the video index page
 * `GET /api/browse/:video_id` - See an individual video
+
+#### `profiles`
+* `POST /api/users/:id/profiles/` - Specific user creates profiles
+* `DELETE /api/users/:id/profiles/:id` - User deletes profile
+* `PATCH /api/users/:id/profiles/:id` - User edits login information
